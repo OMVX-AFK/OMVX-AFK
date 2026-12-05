@@ -1,55 +1,83 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
+<!-- Animated Top Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0F172A,100:0284C7&height=210&section=header&text=OMVX&fontSize=72&fontColor=F8FAFC&fontAlignY=38&desc=CO-FOUNDER%20%26%20CTO%20%C2%B7%20AUTOMATION%20%26%20FULL-STACK%20ARCHITECT&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="OMVX Banner" />
+
+<!-- Animated Typing Sub-Header -->
 <a href="https://github.com/OMVX-AFK">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1000&color=E6EDF3&center=true&vCenter=true&width=720&lines=Omar+Mohamed+%E2%80%94+OMVX;Full-Stack+Web+%26+Mobile+Engineer;Co-Founder+%26+CTO+%C2%B7+Systems+%26+UI+Architecture;Building+High-Craft+Bilingual+Digital+Products" alt="OMVX Typing Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Architecting+Scalable+Web+%26+Mobile+Systems;AI+Agents+%26+End-to-End+Workflow+Automation;Co-Founder+%26+CTO+Across+Multiple+Tech+Ventures;Engineering+High-Craft+Bilingual+Digital+Products" alt="OMVX Typing" />
 </a>
 
-<p align="center">
-  <strong>Next.js · TypeScript · Laravel · React Native · Cloud VPS · Big Data</strong><br/>
-  <sub>Cairo / Giza, Egypt — Engineering flagship web platforms, bilingual RTL/LTR architectures, and scalable full-stack systems.</sub>
-</p>
+<br/>
 
+<!-- Telemetry Badges -->
 <p align="center">
-  <a href="https://mainflare.com">
-    <img src="https://img.shields.io/badge/Mainflare-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Mainflare" />
-  </a>
-  <a href="https://maqbin.com">
-    <img src="https://img.shields.io/badge/Maqbin-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Maqbin" />
-  </a>
-  <a href="https://github.com/OMVX-AFK">
-    <img src="https://img.shields.io/badge/GitHub-OMVX--AFK-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- استبدل الرابط تحت بلينكدإن أو الإيميل بتاعك -->
-  <a href="mailto:your-email@domain.com">
-    <img src="https://img.shields.io/badge/Contact-Email-2F81F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=OMVX-AFK&label=PROFILE+VIEWS&color=0284C7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/OMVX-AFK?label=FOLLOWERS&color=0F172A&style=for-the-badge&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/ROLE-CO--FOUNDER%20%26%20CTO-38BDF8?style=for-the-badge&logo=probot&logoColor=050816" alt="CTO" />
+  <img src="https://img.shields.io/badge/STATUS-SHIPPING%20IN%20PRODUCTION-10B981?style=for-the-badge" alt="Shipping" />
 </p>
 
 </div>
 
 ---
 
-### Engineering Focus
+### `>_` System Profile
 
-I architect and ship production software end-to-end—from motion-rich editorial interfaces and strict bilingual (**Arabic RTL / English LTR**) frontends to backend APIs, data pipelines, and self-managed Linux VPS infrastructure.
+```ts
+const OMVX = {
+  handle: "OMVX-AFK",
+  role: "Co-Founder & CTO (Multiple Software & Tech Ventures)",
+  location: "Egypt",
+  coreDomains: [
+    "AI & Workflow Automation",
+    "Full-Stack Web Architecture",
+    "Cross-Platform Mobile Systems",
+    "Big Data Pipelines & Cloud Infrastructure"
+  ],
+  engineeringPhilosophy: "Automate the repetitive. Architect for scale. Never ship slop.",
+  sideCraft: "Audio Engineering · Music Production · Sound Design"
+};
+```
+
+---
+
+### Core Capabilities & Engineering Arsenal
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Frontend &amp; Interactive UI Architecture</h4>
+      <h4>⚡ Automation &amp; AI Orchestration</h4>
       <ul>
-        <li>Flagship <strong>Next.js (App Router)</strong> &amp; <strong>TypeScript</strong> applications built for speed, SEO, and visual restraint.</li>
-        <li>Custom <strong>3D/motion showcases</strong> (Framer Motion, CSS 3D perspective) and bespoke design systems without template bloat.</li>
-        <li>Native <strong>Arabic RTL / English LTR</strong> synchronization—typography, layout mirroring, and localized flows.</li>
+        <li><strong>AI Coding Agents &amp; Multi-Agent Workflows:</strong> Orchestrating autonomous local coding agents, prompt architectures, and rapid full-stack delivery pipelines.</li>
+        <li><strong>Process &amp; API Automation:</strong> Custom Python &amp; Node.js automation scripts, webhook orchestration, scraping/data ingestion, and headless browser workflows.</li>
+        <li><strong>Data &amp; Analytics Pipelines:</strong> Distributed ETL &amp; clickstream processing built with <strong>Python</strong> and <strong>PySpark</strong>.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>Backend, Mobile &amp; Infrastructure</h4>
+      <h4>🏗️ Full-Stack &amp; Bilingual Web Architecture</h4>
       <ul>
-        <li>Scalable <strong>Laravel &amp; PHP 8</strong> backends, REST APIs, multi-currency logic, and relational data modeling.</li>
-        <li>Cross-platform mobile &amp; web prototyping with <strong>React Native</strong> and <strong>Figma</strong>.</li>
-        <li>Production deployments on <strong>Linux VPS (CloudPanel)</strong>, <strong>Cloudflare</strong> DNS/Edge caching, and <strong>Vercel</strong>.</li>
+        <li><strong>Modern Frontend Engineering:</strong> Flagship <strong>Next.js (App Router)</strong>, <strong>React</strong>, and <strong>TypeScript</strong> platforms engineered for performance and visual impact.</li>
+        <li><strong>Interactive 3D &amp; Motion UI:</strong> Custom 3D coverflows, Framer Motion choreography, and bespoke design systems.</li>
+        <li><strong>Native RTL / LTR Systems:</strong> Synchronized Arabic &amp; English architectures with multi-currency and localized UX.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend, Mobile &amp; Core CS</h4>
+      <ul>
+        <li><strong>Backend Engineering:</strong> Scalable <strong>Laravel / PHP 8</strong>, <strong>Node.js</strong>, RESTful APIs, relational modeling, and e-commerce/booking engines.</li>
+        <li><strong>Mobile Development:</strong> Cross-platform apps and interactive prototypes with <strong>React Native</strong> and <strong>Figma</strong>.</li>
+        <li><strong>Computer Science Foundations:</strong> Data Structures, Compiler Design, Artificial Intelligence, and Network Security.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>☁️ Cloud, DevOps &amp; Production Ops</h4>
+      <ul>
+        <li><strong>Self-Managed Infrastructure:</strong> Linux VPS provisioning, server hardening, and deployment management via <strong>CloudPanel</strong>.</li>
+        <li><strong>Edge &amp; Delivery:</strong> <strong>Cloudflare</strong> DNS, SSL, caching/security rules, and CI/CD deployments on <strong>Vercel</strong>.</li>
+        <li><strong>Version Control &amp; Architecture:</strong> Clean Git workflows, modular monorepos, and zero-downtime production rollouts.</li>
       </ul>
     </td>
   </tr>
@@ -57,77 +85,67 @@ I architect and ship production software end-to-end—from motion-rich editorial
 
 ---
 
-### Technical Stack
-
-**Frontend & Motion**  
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-0D1117?style=for-the-badge&logo=alpinedotjs&logoColor=8BC0D0)
-
-**Backend, Mobile & Data**  
-![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=FF2D20)
-![PHP](https://img.shields.io/badge/PHP_8-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Apache Spark](https://img.shields.io/badge/PySpark-0D1117?style=for-the-badge&logo=apachespark&logoColor=E25A1C)
-
-**Infrastructure, Cloud & Tooling**  
-![Linux](https://img.shields.io/badge/Linux_VPS-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E)
-
----
-
-### Featured Architecture & Production Work
-
-#### 1. [Mainflare](https://mainflare.com) — Digital Agency & Conversion Platform
-> **Stack:** `Next.js` · `TypeScript` · `Tailwind CSS` · `Bilingual RTL/LTR`
-- Engineered a conversion-focused agency storefront with synchronized Arabic/English layouts, tiered service packaging, and custom typography hierarchy.
-
-#### 2. [Maqbin](https://maqbin.com) — Interactive Product & Real Estate Platform
-> **Stack:** `Next.js` · `Framer Motion` · `TypeScript` · `Cloudflare`
-- Built an interactive showcase featuring smooth motion choreography, curated visual grids, and responsive cross-breakpoint navigation.
-
-#### 3. Kasama Tours — Luxury Egyptian Inbound Travel Showcase
-> **Stack:** `Next.js (App Router)` · `TypeScript` · `Framer Motion` · `Tailwind CSS`
-- Architected a flagship luxury travel prototype featuring programmatic brand-color extraction from client assets, an infinite 3D perspective coverflow carousel, interactive itinerary drawers, and editorial concierge inquiry flows.
-
-#### 4. Red Sea Guidebook — Multi-Currency Tourism Booking System
-> **Stack:** `Laravel 11` · `PHP 8.3` · `Tailwind CSS` · `Alpine.js`
-- Full-stack destination platform with dynamic **EGP / USD** currency switching, full **RTL/LTR** localization, and modular tour management.
-
-#### 5. MoviesAndSeries — Cross-Platform Discovery & Rating Prototype
-> **Stack:** `React Native` · `TypeScript` · `Figma`
-- Designed and prototyped an IMDb-inspired cross-platform media discovery experience focused on clean information density and mobile-first navigation.
-
-#### 6. E-Commerce Clickstream & Customer Behavior Pipeline
-> **Stack:** `Python` · `PySpark` · `Big Data Architecture`
-- Designed a multi-stage distributed data pipeline to ingest, clean, aggregate, and analyze e-commerce clickstream events and customer conversion funnels.
-
----
-
-### GitHub Analytics
+### Tech Stack Matrix
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OMVX-AFK&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&include_all_commits=true&count_private=true" alt="OMVX GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMVX-AFK&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&langs_count=6" alt="Top Languages" />
+
+**Languages, Frameworks & Runtime**  
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp,java,nextjs,react,tailwind,laravel,nodejs&perline=11" alt="Core Stack" />
+
+<br/><br/>
+
+**Infrastructure, Data, Design & Tooling**  
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,cloudflare,vercel,docker,git,github,mysql,postgres,figma,vscode,bash&perline=11" alt="Infra and Tools" />
+
+<br/><br/>
+
+<!-- Specialized Automation & Systems Badges -->
+![AI Agents](https://img.shields.io/badge/AI_Agent_Orchestration-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0F172A?style=for-the-badge&logo=n8n&logoColor=38BDF8)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0F172A?style=for-the-badge&logo=framer&logoColor=38BDF8)
+![React Native](https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
+![PySpark](https://img.shields.io/badge/PySpark_Big_Data-0F172A?style=for-the-badge&logo=apachespark&logoColor=38BDF8)
+![CloudPanel](https://img.shields.io/badge/CloudPanel_VPS-0F172A?style=for-the-badge&logo=linux&logoColor=38BDF8)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-0F172A?style=for-the-badge&logo=alpinedotjs&logoColor=38BDF8)
+
+</div>
+
+---
+
+### Selected Production Builds & Systems
+
+| System / Platform | Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **Luxury Inbound Travel Flagship** | Programmatic brand-color extraction from client assets, infinite 3D perspective coverflow carousel, interactive itinerary drawers, and editorial concierge flows. | `Next.js` `TypeScript` `Framer Motion` `Tailwind` |
+| **Multi-Currency Tourism Engine** | Production destination & booking platform featuring dynamic EGP/USD switching, full Arabic RTL / English LTR mirroring, and modular tour architecture. | `Laravel 11` `PHP 8.3` `Alpine.js` `Tailwind` |
+| **Digital Agency & Venture Platforms** | Multiple high-conversion bilingual storefronts and interactive client portals deployed across Cloudflare & Linux VPS infrastructure. | `Next.js` `TypeScript` `CloudPanel` `Cloudflare` |
+| **E-Commerce Clickstream Pipeline** | Distributed Big Data architecture ingesting, cleaning, and analyzing customer clickstream events and behavioral funnels at scale. | `Python` `PySpark` `Big Data` |
+| **MoviesAndSeries Platform** | Cross-platform entertainment discovery & rating mobile/web prototype engineered for dense media UX and rapid navigation. | `React Native` `TypeScript` `Figma` |
+| **Autonomous Dev & Workflow Tooling** | Custom prompt-engineered multi-agent orchestration setups and automation scripts accelerating full-stack prototyping to production. | `AI Agents` `Node.js` `Python` `CLI` |
+
+---
+
+### Live GitHub Telemetry
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=OMVX-AFK&show_icons=true&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="OMVX Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMVX-AFK&layout=compact&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=OMVX-AFK&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=OMVX-AFK&hide_border=true&background=050816&ring=38BDF8&fire=38BDF8&currStreakLabel=F8FAFC&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="OMVX Streak" />
 </div>
 
----
+<br/>
 
+<!-- Contribution Activity Graph -->
 <div align="center">
-  <sub>CS Undergraduate · Systems Thinker · Sound Design &amp; Audio Engineering on the side.</sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OMVX-AFK&bg_color=050816&color=38BDF8&line=0284C7&point=F8FAFC&area=true&hide_border=true" width="100%" alt="OMVX Activity Graph" />
 </div>
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0F172A,100:0284C7&height=110&section=footer" width="100%" alt="Footer Wave" />
