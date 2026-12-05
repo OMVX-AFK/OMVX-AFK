@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Animated Top Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0F172A,100:0284C7&height=210&section=header&text=OMVX&fontSize=72&fontColor=F8FAFC&fontAlignY=38&desc=CO-FOUNDER%20%26%20CTO%20%C2%B7%20AUTOMATION%20%26%20FULL-STACK%20ARCHITECT&descSize=15&descAlignY=62&animation=fadeIn" width="100%" alt="OMVX Banner" />
+<!-- Self-Hosted Local SVG Banner (Zero Downtime) -->
+<img src="./banner.svg" width="100%" alt="OMVX Banner" />
+
+<br/>
 
 <!-- Animated Typing Sub-Header -->
 <a href="https://github.com/OMVX-AFK">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Architecting+Scalable+Web+%26+Mobile+Systems;AI+Agents+%26+End-to-End+Workflow+Automation;Co-Founder+%26+CTO+Across+Multiple+Tech+Ventures;Engineering+High-Craft+Bilingual+Digital+Products" alt="OMVX Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Architecting+Scalable+Web+%26+Mobile+Systems;AI+Agents+%26+End-to-End+Workflow+Automation;Co-Founder+%26+CTO+Across+Multiple+Tech+Ventures;Engineering+High-Craft+Bilingual+Digital+Products" alt="OMVX Typing" />
 </a>
 
 <br/>
@@ -101,7 +103,6 @@ const OMVX = {
 
 <br/><br/>
 
-<!-- Specialized Automation & Systems Badges -->
 ![AI Agents](https://img.shields.io/badge/AI_Agent_Orchestration-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8)
 ![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-0F172A?style=for-the-badge&logo=n8n&logoColor=38BDF8)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0F172A?style=for-the-badge&logo=framer&logoColor=38BDF8)
@@ -130,22 +131,13 @@ const OMVX = {
 ### Live GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=OMVX-AFK&show_icons=true&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="OMVX Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMVX-AFK&layout=compact&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=OMVX-AFK&hide_border=true&background=050816&ring=38BDF8&fire=38BDF8&currStreakLabel=F8FAFC&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="OMVX Streak" />
 </div>
 
 <br/>
 
-<!-- Contribution Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OMVX-AFK&bg_color=050816&color=38BDF8&line=0284C7&point=F8FAFC&area=true&hide_border=true" width="100%" alt="OMVX Activity Graph" />
+  <img src="https://img.shields.io/github/stars/OMVX-AFK?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0284C7&labelColor=050816&logo=github" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/ARCHITECTURE-SYSTEMS%20FIRST-0F172A?style=for-the-badge&labelColor=050816&color=38BDF8" alt="Architecture" />
+  <img src="https://img.shields.io/badge/FOCUS-AUTOMATION%20%26%20SCALE-0F172A?style=for-the-badge&labelColor=050816&color=10B981" alt="Focus" />
 </div>
-
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0F172A,100:0284C7&height=110&section=footer" width="100%" alt="Footer Wave" />
