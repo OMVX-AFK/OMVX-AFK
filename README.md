@@ -1,8 +1,6 @@
 <div align="center">
 
 <!-- Self-Hosted Local SVG Banner (Zero Downtime) -->
-<img src="./banner.svg" width="100%" alt="OMVX Banner" />
-
 <br/>
 
 <!-- Animated Typing Sub-Header -->
